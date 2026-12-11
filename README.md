@@ -43,14 +43,14 @@ mubashir-portfolio/
     │   └── script.js      ← All JavaScript (animations, form, navbar, etc.)
     │
     ├── images/
-    │   ├── portrait.jpg           ← Your profile photo
-    │   ├── project-college.jpg    ← College Management project image
-    │   ├── project-ecommerce.jpg  ← E-Commerce project image
-    │   ├── project-chat.jpg       ← Chat App project image
-    │   ├── project-dashboard.jpg  ← Admin Dashboard project image
-    │   └── project-auth.jpg       ← Auth System project image
+    │   ├── portrait.webp          ← Your profile photo (WebP, optimised, 640×640)
+    │   ├── project-college.webp   ← College Management project image (WebP, 800×447)
+    │   ├── project-ecommerce.webp ← E-Commerce project image (WebP, 800×447)
+    │   ├── project-chat.webp      ← Chat App project image (WebP, 800×447)
+    │   ├── project-dashboard.webp ← Dining Hall Seat Booking project image (WebP, 800×447)
+    │   └── project-auth.webp      ← Auth System project image (WebP, 800×447)
     │
-    └── Muhammad-Mubashir-CV.pdf  ← Your CV (replace with your actual CV)
+    └── Muhammad-Mubashir-WEB-DEV-CV.pdf  ← Your CV (replace with your actual CV)
 ```
 
 ---
@@ -66,9 +66,9 @@ Open `public/index.html` and search for:
 
 ### Change Social Links
 In `public/index.html`, find these placeholders and replace:
-- `YOUR_GITHUB_USERNAME` → your GitHub username
-- `YOUR_LINKEDIN_USERNAME` → your LinkedIn username
-- `YOUR_X_USERNAME` → your Twitter/X username
+- GitHub: https://github.com/mubashir-webdev
+- LinkedIn: https://www.linkedin.com/in/muhammad-mubashir-322388329/
+- X/Twitter: https://x.com/mubashir_Webdev
 
 ### Change Colors
 Open `public/css/style.css` and edit the `:root` section at the top:
@@ -94,13 +94,13 @@ In `public/index.html`, find the `<!-- Project 1 -->` comments and edit the HTML
 ### Replace CV
 Place your actual CV file at:
 ```
-public/Muhammad-Mubashir-CV.pdf
+public/Muhammad-Mubashir-WEB-DEV-CV.pdf
 ```
 
 ### Replace Portrait Photo
 Place your professional photo at:
 ```
-public/images/portrait.jpg
+public/images/portrait.webp
 ```
 Recommended: Square image, min 340×340px.
 

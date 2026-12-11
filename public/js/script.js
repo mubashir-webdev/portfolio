@@ -669,7 +669,7 @@ function hideElement(el) {
 
 /**
  * Creates a placeholder SVG image for the portrait
- * when portrait.jpg is not found.
+ * when portrait.webp is not found.
  */
 function createPortraitPlaceholder() {
   const svg = `<svg xmlns='http://www.w3.org/2000/svg' width='340' height='340' viewBox='0 0 340 340'>
@@ -680,7 +680,7 @@ function createPortraitPlaceholder() {
   </svg>`;
 
   // Create placeholder file hint (for console)
-  console.info('📷 Portrait image not found. Add your photo at: public/images/portrait.jpg');
+  console.info('📷 Portrait image not found. Add your photo at: public/images/portrait.webp');
 }
 
 // -------------------------------------------------------

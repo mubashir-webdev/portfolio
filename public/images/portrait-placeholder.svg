@@ -13,5 +13,5 @@
   <!-- Monogram -->
   <text x="170" y="155" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="900" fill="#8B5CF6">MM</text>
   <!-- Label -->
-  <text x="170" y="330" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#A1A1AA">Add portrait.jpg to public/images/</text>
+  <text x="170" y="330" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#A1A1AA">Add portrait.webp to public/images/</text>
 </svg>
